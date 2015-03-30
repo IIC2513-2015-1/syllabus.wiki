@@ -16,7 +16,6 @@
 * [meta_request](https://github.com/qqshfox/meta_request) en conjunto con [rails_panel](https://github.com/dejan/rails_panel)
 * [spring](https://github.com/rails/spring)
 * [awesome_print](https://github.com/michaeldv/awesome_print)
-* [better_errors](https://github.com/charliesome/better_errors)
 * [binding_of_caller](https://github.com/banister/binding_of_caller)
 * [annotate](https://github.com/ctran/annotate_models)
 * [validates_timeliness](https://github.com/adzap/validates_timeliness)
