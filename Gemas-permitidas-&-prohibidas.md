@@ -1,0 +1,3 @@
+# Permitidas
+
+# Prohibidas
