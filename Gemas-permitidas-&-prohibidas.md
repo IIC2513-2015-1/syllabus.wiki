@@ -24,7 +24,7 @@
 
 # Prohibidas
 * [devise](https://github.com/plataformatec/devise)
-* [bootstrap](https://github.com/seyhunak/twitter-bootstrap-rails)
+* [bootstrap](https://github.com/seyhunak/twitter-bootstrap-rails) ni sub-derivados ni similares
 * [doorkeeper](https://github.com/doorkeeper-gem/doorkeeper)
 * [CanCan](https://github.com/ryanb/cancan)
 
