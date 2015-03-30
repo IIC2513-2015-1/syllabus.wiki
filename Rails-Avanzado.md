@@ -24,6 +24,8 @@ Consultas efectuadas pre-optimización:
 * La primera es para encontrar a la persona con `id` igual a `42`.
 * La segunda es para encontrar los `jobs` asociados a esa persona.
 
+A esto se le llama el problema de **N+1 queries**.
+
 Sería ideal poder efectuar todo eso en una simple consulta. Para esto usamos `eager_load`:
 
 ```ruby
@@ -31,6 +33,7 @@ Person.eager_load(:jobs).find_by_id(42).jobs
 ```
 
 Con esto solo estamos haciendo una sola consulta :ok_hand: 
+Una gema útil para detectar cuando usar `eager_loading` es [bullet](https://github.com/flyerhzm/bullet)
 
 # Asociaciones polimórficas
 
