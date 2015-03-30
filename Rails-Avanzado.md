@@ -41,6 +41,10 @@ Para evitar esto, creamos solo un solo modelo `comments` y le asociamos un `belo
 En los modelos "comentables" les declaramos:
 
 ```ruby
+class Comment < ActiveRecord::Base
+  belongs_to: commentable, polymorphic: true
+end
+
 class Foto < ActiveRecord::Base
   has_many :comments, as: :commentable
 end
