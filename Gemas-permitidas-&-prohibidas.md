@@ -26,4 +26,5 @@
 * [devise](https://github.com/plataformatec/devise)
 * [bootstrap](https://github.com/seyhunak/twitter-bootstrap-rails)
 * [doorkeeper](https://github.com/doorkeeper-gem/doorkeeper)
+* [CanCan](https://github.com/ryanb/cancan)
 
