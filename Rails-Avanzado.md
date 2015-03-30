@@ -33,6 +33,7 @@ Person.eager_load(:jobs).find_by_id(42).jobs
 ```
 
 Con esto solo estamos haciendo **solo una sola consulta** :ok_hand: 
+
 Una gema útil para detectar cuando usar `eager_loading` es [bullet](https://github.com/flyerhzm/bullet)
 
 Uno puede cargar más relaciones, por ejemplo:
