@@ -32,3 +32,22 @@ Person.eager_load(:jobs).find_by_id(42).jobs
 
 Con esto solo estamos haciendo una sola consulta :ok_hand: 
 
+# Asociaciones polimórficas
+
+¿Qué pasa si necesitamos crear, por ejemplo, *comentarios* para `n` modelos para una red social? Sería un caos tener que crear `n` tablas llamadas `comments_modelo1`, `comments_modelo2`, ..., `comments_modelon`.
+
+Para evitar esto, creamos solo un solo modelo `comments` y le asociamos un `belongs_to: commentable, polymorphic: true`.
+
+En los modelos "comentables" les declaramos:
+
+```ruby 
+class Foto < ActiveRecord::Base
+  has_many :comments, as: :commentable
+end
+ 
+class Video < ActiveRecord::Base
+  has_many :comments, as: :commentable
+end
+```
+
+Más información en: http://guides.rubyonrails.org/association_basics.html#polymorphic-associations
