@@ -20,4 +20,15 @@ Al hacer lo siguiente, estamos **haciendo dos consultas** a la base de datos:
 ```ruby
 Person.find_by_id(42).jobs
 ```
-* La primera es para encontrar a la persona con `id` igual a `42`. La segunda es 
+Consultas efectuadas pre-optimización:
+* La primera es para encontrar a la persona con `id` igual a `42`.
+* La segunda es para encontrar los `jobs` asociados a esa persona.
+
+Sería ideal poder efectuar todo eso en una simple consulta. Para esto usamos `eager_load`:
+
+```ruby
+Person.eager_load(:jobs).find_by_id(42).jobs
+```
+
+Con esto solo estamos haciendo una sola consulta :ok_hand: 
+
