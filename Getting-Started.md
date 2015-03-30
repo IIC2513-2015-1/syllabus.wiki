@@ -63,3 +63,6 @@ rails server
 También podemos hacerlo de manera abreviada con `rails s`.
 
 Otro comando útil es `rails console` o `rails c` para poder acceder a la consola de Rails (que también es Ruby).
+
+---
+Basado en: https://www.digitalocean.com/community/tutorials/how-to-setup-ruby-on-rails-with-postgres
