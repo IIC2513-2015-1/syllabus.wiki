@@ -40,7 +40,7 @@ Para evitar esto, creamos solo un solo modelo `comments` y le asociamos un `belo
 
 En los modelos "comentables" les declaramos:
 
-```ruby 
+```ruby
 class Foto < ActiveRecord::Base
   has_many :comments, as: :commentable
 end
