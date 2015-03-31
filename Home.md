@@ -1,1 +1,1 @@
-Welcome to the syllabus wiki!
+Mirar al menú lateral de la derecha ( ͡͡ ° ͜ ʖ ͡ °)﻿
