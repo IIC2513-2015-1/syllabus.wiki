@@ -1,3 +1,5 @@
+> Revisen este Gist, está muy bueno: https://gist.github.com/rstacruz/1569572
+
 ## Scaffold
 Para generar fácilmente recursos puedes hacer:
 ```
