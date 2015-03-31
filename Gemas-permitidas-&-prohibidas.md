@@ -13,6 +13,7 @@
 * [jbuilder](https://github.com/rails/jbuilder)
 * [faye](https://github.com/jamesotron/faye-rails) y sub-derivados
 * [bullet](https://github.com/flyerhzm/bullet)
+* [bcrypt](https://github.com/codahale/bcrypt-ruby)
 * [meta_request](https://github.com/qqshfox/meta_request) en conjunto con [rails_panel](https://github.com/dejan/rails_panel)
 * [spring](https://github.com/rails/spring)
 * [awesome_print](https://github.com/michaeldv/awesome_print)
