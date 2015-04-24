@@ -47,11 +47,17 @@ Person.eager_load(:jobs, :proyects, :boss).find_by_id(42).jobs
 
 Para evitar esto, creamos solo un solo modelo `comments` y le asociamos un `belongs_to: commentable, polymorphic: true`.
 
+Podemos crear la migración manualmente, o podemos usar el generador:
+```
+rails g model Comment user:references commentable:references{polymorphic}
+```
+
 En los modelos "comentables" les declaramos:
 
 ```ruby
 class Comment < ActiveRecord::Base
-  belongs_to: commentable, polymorphic: true
+  belongs_to :user
+  belongs_to :commentable, polymorphic: true
 end
 
 class Foto < ActiveRecord::Base
