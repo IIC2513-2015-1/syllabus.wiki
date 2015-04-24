@@ -22,6 +22,9 @@
 * [validates_timeliness](https://github.com/adzap/validates_timeliness)
 * [rubocop](https://github.com/bbatsov/rubocop)
 * [Omniauth](https://github.com/intridea/omniauth)
+* [RSpec](https://github.com/rspec/rspec-rails)
+* [Faker](https://github.com/stympy/faker)
+* [Factory Girl](https://github.com/thoughtbot/factory_girl)
 
 # Prohibidas
 * [devise](https://github.com/plataformatec/devise)
