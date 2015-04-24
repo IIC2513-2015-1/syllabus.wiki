@@ -52,6 +52,15 @@ Podemos crear la migración manualmente, o podemos usar el generador:
 rails g model Comment user:references commentable:references{polymorphic}
 ```
 
+Debemos tener algo así como migración:
+```
+create_table :comments do |t|
+  # ...
+  t.references :commentable, polymorphic: true, index: true
+  # ...
+end
+```
+
 En los modelos "comentables" les declaramos:
 
 ```ruby
