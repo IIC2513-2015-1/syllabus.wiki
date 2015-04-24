@@ -53,7 +53,7 @@ rails g model Comment user:references commentable:references{polymorphic}
 ```
 
 Debemos tener algo así como migración:
-```
+```ruby
 create_table :comments do |t|
   # ...
   t.references :commentable, polymorphic: true, index: true
